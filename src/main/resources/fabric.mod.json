@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "sinusclient",
+  "version": "${version}",
+  "name": "Sinus Client",
+  "description": "Minimalistischer, regelkonformer PvP- und QoL-Client mit integriertem Modrinth-Mod-Manager.",
+  "authors": ["Sinus Team"],
+  "license": "All-Rights-Reserved",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.sinus.client.SinusClient"]
+  },
+  "mixins": [
+    {
+      "config": "sinus.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
